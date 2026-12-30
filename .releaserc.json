@@ -10,6 +10,11 @@
         "pkgRoot": "packages/apps-config/build"
       }
     ],
-    "@semantic-release/github"
+    [
+      "@semantic-release/github",
+      {
+        "labels": false
+      }
+    ]
   ]
 }
