@@ -1,0 +1,42 @@
+name: Release
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - run: corepack enable
+
+      - run: yarn install --immutable
+
+      - run: yarn build
+
+      - name: Require the current npm version as a baseline tag
+        run: |
+          if ! git rev-parse -q --verify 'refs/tags/apps-config-v2.2.0' >/dev/null; then
+            echo 'Create apps-config-v2.2.0 at the commit corresponding to the currently published npm version before enabling automated releases.' >&2
+            exit 1
+          fi
+
+      - name: Publish release
+        run: yarn semantic-release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
