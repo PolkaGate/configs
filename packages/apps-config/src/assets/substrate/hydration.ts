@@ -5,7 +5,7 @@
 
 import type { Asset } from '../types.js';
 
-import { assetsAstrSVG, assetsBillcoinSVG, assetsBncSVG, assetsCfgSVG, assetsDaiSVG, assetsDedSVG, assetsDotSVG, assetsEthSVG, assetsGlmrSVG, assetsHdxSVG, assetsIntrSVG, assetsNodlSVG, assetsPhaSVG, assetsPinkSVG, assetsSubSVG, assetsUsdcMoonbeamSVG, assetsUsdcSVG, assetsUsdtSVG, assetsWbtcSVG, assetsZtgSVG } from '../../ui/logos/assets/index.js';
+import { assetsAstrSVG, assetsBillCoinSVG, assetsBncSVG, assetsCfgSVG, assetsDaiSVG, assetsDedSVG, assetsDotSVG, assetsEthSVG, assetsGlmrSVG, assetsHdxSVG, assetsIntrSVG, assetsNodlSVG, assetsPhaSVG, assetsPinkSVG, assetsSubSVG, assetsUsdcMoonbeamSVG, assetsUsdcSVG, assetsUsdtSVG, assetsWbtcSVG, assetsZtgSVG } from '../../ui/logos/assets/index.js';
 import { squareAstarSVG, squareBifrostPolkadotSVG, squareBillSVG, squareBtcSVG, squareCentrifugeSVG, squareDaiSVG, squareEthereumSVG, squareHydraDXSVG, squareInterlaySVG, squareMoonbeamSVG, squareNodleSVG, squarePhalaSVG, squarePolkadotSVG, squareSubsocialParachainSVG, squareUsdcSVG, squareZeitgeistSVG } from '../../ui/logos/square/index.js';
 
 export const hydration: Asset[] = [
@@ -462,7 +462,7 @@ export const hydration: Asset[] = [
     type: 'orml',
     ui: {
       color: '#000',
-      logo: assetsBillcoinSVG,
+      logo: assetsBillCoinSVG,
       logoSquare: squareBillSVG,
       subLogo: true
     },

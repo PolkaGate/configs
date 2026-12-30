@@ -5,7 +5,7 @@
 
 import type { Asset } from '../types.js';
 
-import { assetsBillcoinSVG, assetsPolkagateSVG, assetsWndSVG } from '../../ui/logos/assets/index.js';
+import { assetsBillCoinSVG, assetsPolkagateSVG, assetsWndSVG } from '../../ui/logos/assets/index.js';
 import { squareBillSVG, squareWestendTestnetSVG } from '../../ui/logos/square/index.js';
 
 export const westendAssetHub: Asset[] = [
@@ -30,7 +30,7 @@ export const westendAssetHub: Asset[] = [
     text: 'BILLCOIN',
     ui: {
       color: '#000',
-      logo: assetsBillcoinSVG,
+      logo: assetsBillCoinSVG,
       logoSquare: squareBillSVG,
       subLogo: true
     }

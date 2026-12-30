@@ -5,7 +5,7 @@
 
 import type { Asset } from '../types.js';
 
-import { assetsBillcoinSVG, assetsDedSVG, assetsDotSVG, assetsKsmSVG, assetsMythSVG, assetsPinkSVG, assetsUsdcSVG, assetsUsdtSVG } from '../../ui/logos/assets/index.js';
+import { assetsBillCoinSVG, assetsDedSVG, assetsDotSVG, assetsKsmSVG, assetsMythSVG, assetsPinkSVG, assetsUsdcSVG, assetsUsdtSVG } from '../../ui/logos/assets/index.js';
 import { squareBillSVG, squareKusamaSVG, squareMythSVG, squarePolkadotSVG, squareTetherSVG, squareUsdcSVG } from '../../ui/logos/square/index.js';
 
 export const polkadotAssetHub: Asset[] = [
@@ -86,7 +86,7 @@ export const polkadotAssetHub: Asset[] = [
     text: 'BILLCOIN',
     ui: {
       color: '#000',
-      logo: assetsBillcoinSVG,
+      logo: assetsBillCoinSVG,
       logoSquare: squareBillSVG,
       subLogo: true
     }

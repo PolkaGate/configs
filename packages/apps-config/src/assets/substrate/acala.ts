@@ -5,7 +5,7 @@
 
 import type { Asset } from '../types.js';
 
-import { assetsAcaSVG, assetsASEEDSVG, assetsAstrSVG, assetsBtcSVG, assetsDaiSVG, assetsDotSVG, assetsEqSVG, assetsGlmrSVG, assetsIntrSVG, assetsLcDOTSVG, assetsLdotSVG, assetsParaSVG, assetsPinkSVG, assetsUsdtSVG } from '../../ui/logos/assets/index.js';
+import { assetsAcaSVG, assetsASEEDSVG, assetsAstrSVG, assetsBtcSVG, assetsDaiSVG, assetsDotSVG, assetsEqSVG, assetsGlmrSVG, assetsIntrSVG, assetsLcDotSVG, assetsLDotSVG, assetsParaSVG, assetsPinkSVG, assetsUsdtSVG } from '../../ui/logos/assets/index.js';
 import { squareAcalaSVG, squareAseedSVG, squareAstarSVG, squareBtcSVG, squareDaiSVG, squareEquilibriumSVG, squareInterlaySVG, squareParallelSVG, squarePolkadotSVG, squareTetherSVG } from '../../ui/logos/square/index.js';
 
 export const acala: Asset[] = [
@@ -28,7 +28,7 @@ export const acala: Asset[] = [
     type: 'orml',
     ui: {
       color: '#de037869',
-      logo: assetsLdotSVG,
+      logo: assetsLDotSVG,
       logoSquare: squarePolkadotSVG,
       subLogo: true
     },
@@ -85,7 +85,7 @@ export const acala: Asset[] = [
     type: 'orml',
     ui: {
       color: '#6c3d67',
-      logo: assetsLcDOTSVG,
+      logo: assetsLcDotSVG,
       logoSquare: squarePolkadotSVG,
       subLogo: true
     },
