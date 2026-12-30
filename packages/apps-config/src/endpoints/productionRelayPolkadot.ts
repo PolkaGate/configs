@@ -4,9 +4,9 @@
 import type { EndpointOption } from './types.js';
 
 import { POLKADOT_GENESIS } from '../api/constants.js';
-import { chainsAcurastSVG, chainsBitgreenPNG, chainsGeminisPNG, chainsLogionPNG, chainsMyxcavPNG, chainsOakPNG, chainsPeoplePolkadotSVG, chainsTotemSVG, chainsWatrPNG } from '../ui/logos/chains/index.js';
+import { chainsAcurastSVG, chainsBitgreenPNG, chainsBulletinSVG, chainsGeminisPNG, chainsLogionPNG, chainsMyxcavPNG, chainsOakPNG, chainsPeoplePolkadotSVG, chainsTotemSVG, chainsWatrPNG } from '../ui/logos/chains/index.js';
 import { assetsAcaSVG, assetsAjunSVG, assetsAstrSVG, assetsAvtSVG, assetsBncSVG, assetsBridgeSVG, assetsCfgSVG, assetsClvSVG, assetsConvSVG, assetsDotSVG, assetsEnjSVG, assetsEqSVG, assetsEwtSVG, assetsFrqcySVG, assetsGlmrSVG, assetsHashSVG, assetsHdxSVG, assetsHeiSVG, assetsIntrSVG, assetsKiltSVG, assetsLaosSVG, assetsLayrSVG, assetsMantaSVG, assetsMythSVG, assetsNeuroSVG, assetsNodlSVG, assetsParaSVG, assetsPeaqSVG, assetsPenSVG, assetsPhaSVG, assetsRingSVG, assetsSamaSVG, assetsSubSVG, assetsTeerSVG, assetsTntSVG, assetsUnqSVG, assetsVarchSVG, assetsXrtSVG, assetsZtgSVG } from '../ui/logos/assets/index.js';
-import { nodesAresOdysseySVG, nodesAssetHubSVG, nodesCrustParachainSVG, nodesHyperbridgePNG, nodesJamtonSVG, nodesKylinPNG, nodesOmnibtcSVG, nodesSoraSubstrateSVG, nodesSubdaoPNG, nodesSubgameSVG, nodesXodePNG } from '../ui/logos/nodes/index.js';
+import { nodesAresOdysseySVG, nodesAssetHubSVG, nodesContinuumPNG, nodesCrustParachainSVG, nodesHyperbridgePNG, nodesJamtonSVG, nodesKylinPNG, nodesOmnibtcSVG, nodesPolkadexSVG, nodesSoraSubstrateSVG, nodesSubdaoPNG, nodesSubgameSVG, nodesXodePNG } from '../ui/logos/nodes/index.js';
 import { squareAcalaSVG, squareAjunaSVG, squareAresSVG, squareAstarSVG, squareAventusSVG, squareBifrostPolkadotSVG, squareBitgreenSVG, squareCentrifugeSVG, squareCoinversationSVG, squareComposableFinanceSVG, squareCrustStandaloneSVG, squareDarwiniaSVG, squareEfinitySVG, squareEnergyWebChainSVG, squareEquilibriumSVG, squareFrequencySVG, squareGeminisSVG, squareHashedSVG, squareHydraDXSVG, squareIntegriteeSVG, squareInterlaySVG, squareInvArchSVG, squareKiltSpiritnetSVG, squareKylinSVG, squareLogionSVG, squareMantaSVG, squareMoonbeamSVG, squareMoonsamaSVG, squareNeuroWebSVG, squareNodleSVG, squareOakSVG, squareOmniBTCSVG, squareParallelSVG, squarePeaqSVG, squarePendulumSVG, squarePhalaSVG, squarePolkadotAssetHubSVG, squarePolkadotBridgeHubSVG, squarePolkadotCollectivesSVG, squarePolkadotSVG, squareSoraSVG, squareSubDAOSVG, squareSubsocialParachainSVG, squareTotemSVG, squareUniqueSVG, squareWatrSVG, squareZeitgeistSVG } from '../ui/logos/square/index.js';
 import { getTeleports } from './util.js';
 
@@ -27,9 +27,7 @@ export const prodParasPolkadot: Omit<EndpointOption, 'teleport'>[] = [
       'Acala Foundation 1': 'wss://acala-rpc-1.aca-api.network',
       // 'Acala Foundation 2': 'wss://acala-rpc-2.aca-api.network/ws', // https://github.com/polkadot-js/apps/issues/6965
       'Acala Foundation 3': 'wss://acala-rpc-3.aca-api.network/ws',
-      Dwellir: 'wss://acala-rpc.n.dwellir.com',
-      IBP1: 'wss://acala.ibp.network',
-      IBP2: 'wss://acala.dotters.network'
+      Dwellir: 'wss://acala-rpc.n.dwellir.com'
       // LuckyFriday: 'wss://rpc-acala.luckyfriday.io', // https://github.com/polkadot-js/apps/issues/10728
       // 'Automata 1RPC': 'wss://1rpc.io/aca' // https://github.com/polkadot-js/apps/issues/8648
       // OnFinality: 'wss://acala-polkadot.api.onfinality.io/public-ws'
@@ -60,9 +58,7 @@ export const prodParasPolkadot: Omit<EndpointOption, 'teleport'>[] = [
     info: 'ajuna',
     paraId: 2051,
     providers: {
-      AjunaNetwork: 'wss://rpc-para.ajuna.network',
-      IBP1: 'wss://ajuna.ibp.network',
-      IBP2: 'wss://ajuna.dotters.network'
+      AjunaNetwork: 'wss://rpc-para.ajuna.network'
       // OnFinality: 'wss://ajuna.api.onfinality.io/public-ws'
       // RadiumBlock: 'wss://ajuna.public.curie.radiumblock.co/ws' https://github.com/polkadot-js/apps/issues/10990
     },
@@ -97,7 +93,7 @@ export const prodParasPolkadot: Omit<EndpointOption, 'teleport'>[] = [
       // Blast: 'wss://astar.public.blastapi.io', // https://github.com/polkadot-js/apps/issues/11965
       Dwellir: 'wss://astar-rpc.n.dwellir.com',
       OnFinality: 'wss://astar.api.onfinality.io/public-ws',
-      RadiumBlock: 'wss://astar.public.curie.radiumblock.co/ws',
+      // RadiumBlock: 'wss://astar.public.curie.radiumblock.co/ws',
       'light client': 'light://substrate-connect/polkadot/astar'
     },
     text: 'Astar',
@@ -126,8 +122,6 @@ export const prodParasPolkadot: Omit<EndpointOption, 'teleport'>[] = [
     info: 'bifrost',
     paraId: 2030,
     providers: {
-      IBP1: 'wss://bifrost-polkadot.ibp.network',
-      IBP2: 'wss://bifrost-polkadot.dotters.network',
       Liebi: 'wss://hk.p.bifrost-rpc.liebi.com/ws',
       LiebiEU: 'wss://eu.bifrost-polkadot-rpc.liebi.com/ws'
       // OnFinality: 'wss://bifrost-polkadot.api.onfinality.io/public-ws',
@@ -214,19 +208,19 @@ export const prodParasPolkadot: Omit<EndpointOption, 'teleport'>[] = [
       logoSquare: squareComposableFinanceSVG
     }
   },
-  // {
-  //   homepage: 'https://mnet.io/?ref=polkadotjs',
-  //   info: 'continuum',
-  //   paraId: 3346,
-  //   providers: {
-  //     // MNet: 'wss://continuum-rpc-1.metaverse.network/wss' // https://github.com/polkadot-js/apps/issues/11531
-  //   },
-  //   text: 'Continuum',
-  //   ui: {
-  //     color: 'linear-gradient(94deg, #2B388F 2.95%, #DB126E 97.18%)',
-  //     logo: nodesContinuumPNG
-  //   }
-  // },
+  {
+    homepage: 'https://mnet.io/?ref=polkadotjs',
+    info: 'continuum',
+    paraId: 3346,
+    providers: {
+      // MNet: 'wss://continuum-rpc-1.metaverse.network/wss' // https://github.com/polkadot-js/apps/issues/11531
+    },
+    text: 'Continuum',
+    ui: {
+      color: 'linear-gradient(94deg, #2B388F 2.95%, #DB126E 97.18%)',
+      logo: nodesContinuumPNG
+    }
+  },
   {
     homepage: 'https://crust.network',
     info: 'crustParachain',
@@ -372,14 +366,12 @@ export const prodParasPolkadot: Omit<EndpointOption, 'teleport'>[] = [
   },
   {
     homepage: 'https://hydration.net/',
-    info: 'hydration',
+    info: 'hydradx',
     paraId: 2034,
     providers: {
       Dwellir: 'wss://hydration-rpc.n.dwellir.com',
       'Galactic Council': 'wss://rpc.hydradx.cloud',
-      Helikon: 'wss://rpc.helikon.io/hydradx',
-      IBP1: 'wss://hydration.ibp.network',
-      IBP2: 'wss://hydration.dotters.network'
+      Helikon: 'wss://rpc.helikon.io/hydradx'
       // OnFinality: 'wss://hydradx.api.onfinality.io/public-ws' // https://github.com/polkadot-js/apps/issues/9986
       // ZeePrime: 'wss://rpc-lb.data6.zp-labs.net:8443/hydradx/ws/?token=2ZGuGivPJJAxXiT1hR1Yg2MXGjMrhEBYFjgbdPi' // https://github.com/polkadot-js/apps/issues/9760
     },
@@ -396,8 +388,7 @@ export const prodParasPolkadot: Omit<EndpointOption, 'teleport'>[] = [
     paraId: 3367,
     providers: {
       BlockOps: 'wss://hyperbridge-nexus-rpc.blockops.network',
-      IBP1: 'wss://nexus.ibp.network',
-      IBP2: 'wss://nexus.dotters.network'
+      'Polytope Labs': 'wss://nexus.rpc.polytope.technology'
     },
     text: 'Hyperbridge (Nexus)',
     ui: {
@@ -481,9 +472,7 @@ export const prodParasPolkadot: Omit<EndpointOption, 'teleport'>[] = [
     info: 'kilt',
     paraId: 2086,
     providers: {
-      BOTLabs: 'wss://spiritnet.kilt.io/',
-      Dwellir: 'wss://kilt-rpc.dwellir.com',
-      // OnFinality: 'wss://spiritnet.api.onfinality.io/public-ws'
+      // 'KILT Foundation': 'wss://spiritnet.kilt.io/' // https://github.com/polkadot-js/apps/issues/12076
     },
     text: 'KILT Spiritnet',
     ui: {
@@ -559,12 +548,10 @@ export const prodParasPolkadot: Omit<EndpointOption, 'teleport'>[] = [
       Allnodes: 'wss://moonbeam-rpc.publicnode.com',
       // 'Automata 1RPC': 'wss://1rpc.io/glmr', // https://github.com/polkadot-js/apps/issues/10566
       // Blast: 'wss://moonbeam.public.blastapi.io', // https://github.com/polkadot-js/apps/issues/11965
-      // Dwellir: 'wss://moonbeam-rpc.n.dwellir.com', // https://github.com/polkadot-js/apps/issues/11935
-      IBP1: 'wss://moonbeam.ibp.network',
-      IBP2: 'wss://moonbeam.dotters.network',
+      Dwellir: 'wss://moonbeam-rpc.n.dwellir.com',
       'Moonbeam Foundation': 'wss://wss.api.moonbeam.network',
       OnFinality: 'wss://moonbeam.api.onfinality.io/public-ws',
-      RadiumBlock: 'wss://moonbeam.public.curie.radiumblock.co/ws',
+      // RadiumBlock: 'wss://moonbeam.public.curie.radiumblock.co/ws',
       UnitedBloc: 'wss://moonbeam.unitedbloc.com'
     },
     text: 'Moonbeam',
@@ -593,7 +580,7 @@ export const prodParasPolkadot: Omit<EndpointOption, 'teleport'>[] = [
     info: 'mythos',
     paraId: 3369,
     providers: {
-      parity: 'wss://polkadot-mythos-rpc.polkadot.io'
+      dmarket: 'wss://mythos-rpc.dmarket.com/'
     },
     text: 'Mythos',
     ui: {
@@ -621,7 +608,7 @@ export const prodParasPolkadot: Omit<EndpointOption, 'teleport'>[] = [
     paraId: 2026,
     providers: {
       // Dwellir: 'wss://nodle-rpc.dwellir.com', // https://github.com/polkadot-js/apps/issues/11965
-      OnFinality: 'wss://nodle-parachain.api.onfinality.io/public-ws'
+      // OnFinality: 'wss://nodle-parachain.api.onfinality.io/public-ws'
     },
     text: 'Nodle',
     ui: {
@@ -708,11 +695,11 @@ export const prodParasPolkadot: Omit<EndpointOption, 'teleport'>[] = [
     info: 'phala',
     paraId: 2035,
     providers: {
-      Dwellir: 'wss://phala-rpc.n.dwellir.com',
+      Dwellir: 'wss://phala-rpc.n.dwellir.com'
       // Helikon: 'wss://rpc.helikon.io/phala',
       // OnFinality: 'wss://phala.api.onfinality.io/public-ws',
       // Phala: 'wss://api.phala.network/ws', // https://github.com/polkadot-js/apps/issues/11251
-      RadiumBlock: 'wss://phala.public.curie.radiumblock.co/ws'
+      // RadiumBlock: 'wss://phala.public.curie.radiumblock.co/ws'
       // Rockx: 'wss://rockx-phala.w3node.com/polka-public-phala/ws' // https://github.com/polkadot-js/apps/issues/10728
     },
     text: 'Phala Network',
@@ -722,34 +709,34 @@ export const prodParasPolkadot: Omit<EndpointOption, 'teleport'>[] = [
       logoSquare: squarePhalaSVG
     }
   },
-  // {
-  //   homepage: 'https://polkadex.trade/crowdloans',
-  //   info: 'polkadex',
-  //   paraId: 3363,
-  //   providers: {
-  //     // OnFinality: 'wss://polkadex-parachain.api.onfinality.io/public-ws',
-  //     // RadiumBlock: 'wss://polkadex-parachain.public.curie.radiumblock.co/ws'
-  //   },
-  //   text: 'Polkadex',
-  //   ui: {
-  //     color: '#7C30DD',
-  //     logo: nodesPolkadexSVG
-  //   }
-  // },
-  // {
-  //   homepage: 'https://polkadex.trade/',
-  //   info: 'polkadex',
-  //   paraId: 2040,
-  //   providers: {
-  //     // OnFinality: 'wss://polkadex-parachain.api.onfinality.io/public-ws',
-  //     // RadiumBlock: 'wss://polkadex-parachain.public.curie.radiumblock.co/ws' // https://github.com/polkadot-js/apps/issues/11577
-  //   },
-  //   text: 'Polkadex',
-  //   ui: {
-  //     color: '#7C30DD',
-  //     logo: nodesPolkadexSVG
-  //   }
-  // },
+  {
+    homepage: 'https://polkadex.trade/crowdloans',
+    info: 'polkadex',
+    paraId: 3363,
+    providers: {
+      // OnFinality: 'wss://polkadex-parachain.api.onfinality.io/public-ws',
+      // RadiumBlock: 'wss://polkadex-parachain.public.curie.radiumblock.co/ws'
+    },
+    text: 'Polkadex',
+    ui: {
+      color: '#7C30DD',
+      logo: nodesPolkadexSVG
+    }
+  },
+  {
+    homepage: 'https://polkadex.trade/',
+    info: 'polkadex',
+    paraId: 2040,
+    providers: {
+      // OnFinality: 'wss://polkadex-parachain.api.onfinality.io/public-ws',
+      // RadiumBlock: 'wss://polkadex-parachain.public.curie.radiumblock.co/ws' // https://github.com/polkadot-js/apps/issues/11577
+    },
+    text: 'Polkadex',
+    ui: {
+      color: '#7C30DD',
+      logo: nodesPolkadexSVG
+    }
+  },
   {
     homepage: 'http://robonomics.network/',
     info: 'robonomics',
@@ -839,9 +826,7 @@ export const prodParasPolkadot: Omit<EndpointOption, 'teleport'>[] = [
     paraId: 2037,
     providers: {
       // Dwellir: 'wss://unique-rpc.n.dwellir.com', // https://github.com/polkadot-js/apps/issues/11531
-      'Geo Load Balancer': 'wss://ws.unique.network',
-      IBP1: 'wss://unique.ibp.network',
-      IBP2: 'wss://unique.dotters.network'
+      'Geo Load Balancer': 'wss://ws.unique.network'
       // OnFinality: 'wss://unique.api.onfinality.io/public-ws', // https://github.com/polkadot-js/apps/issues/10030
       // 'Unique America': 'wss://us-ws.unique.network',
       // 'Unique Asia': 'wss://asia-ws.unique.network',
@@ -887,8 +872,9 @@ export const prodParasPolkadot: Omit<EndpointOption, 'teleport'>[] = [
     info: 'xode',
     paraId: 3417,
     providers: {
-      XodeCommunity: 'wss://polkadot-rpcnode.xode.net',
-      Zeeve: 'wss://xode-polkadot-rpc-01.zeeve.net/y0yxg038wn1fncc/rpc'
+      RakSonCebu: 'wss://rakson-ceb-rpc.xode.net',
+      RakSonKorea: 'wss://rakson-rpc.xode.net',
+      XodeCommunity: 'wss://polkadot-rpcnode.xode.net'
     },
     text: 'Xode',
     ui: {
@@ -911,7 +897,6 @@ export const prodParasPolkadot: Omit<EndpointOption, 'teleport'>[] = [
       logoSquare: squareZeitgeistSVG
     }
   }
-
 ];
 
 export const prodParasPolkadotCommon: EndpointOption[] = [
@@ -921,18 +906,16 @@ export const prodParasPolkadotCommon: EndpointOption[] = [
     paraId: 1000,
     providers: {
       Dwellir: 'wss://asset-hub-polkadot-rpc.n.dwellir.com',
-      'Dwellir Tunisia': 'wss://statemint-rpc-tn.dwellir.com',
-      IBP1: 'wss://asset-hub-polkadot.ibp.network',
-      IBP2: 'wss://asset-hub-polkadot.dotters.network',
+      'Gatotech Unlimited': 'wss://asset-hub-polkadot.gatotech.network',
+      Helixstreet: 'wss://rpc-asset-hub-polkadot.helixstreet.io',
       LuckyFriday: 'wss://rpc-asset-hub-polkadot.luckyfriday.io',
       OnFinality: 'wss://statemint.api.onfinality.io/public-ws',
       Parity: 'wss://polkadot-asset-hub-rpc.polkadot.io',
-      'Permanence DAO EU': 'wss://asset-hub-polkadot.rpc.permanence.io',
-      RadiumBlock: 'wss://statemint.public.curie.radiumblock.co/ws'
-      // Stakeworld: 'wss://rpc-asset-hub-polkadot.stakeworld.io'
+      // RadiumBlock: 'wss://statemint.public.curie.radiumblock.co/ws'
+      Stakeworld: 'wss://rpc-asset-hub-polkadot.stakeworld.io'
     },
     relayName: 'polkadot',
-    teleport: [-1, 1002, 1001, 1005, 1004],
+    teleport: [-1, 1002, 1001, 1005, 1004, 1010],
     text: 'Asset Hub',
     ui: {
       color: '#86e62a',
@@ -946,14 +929,12 @@ export const prodParasPolkadotCommon: EndpointOption[] = [
     paraId: 1002,
     providers: {
       Dwellir: 'wss://bridge-hub-polkadot-rpc.n.dwellir.com',
-      'Dwellir Tunisia': 'wss://polkadot-bridge-hub-rpc-tn.dwellir.com',
-      IBP1: 'wss://bridge-hub-polkadot.ibp.network',
-      IBP2: 'wss://bridge-hub-polkadot.dotters.network',
       LuckyFriday: 'wss://rpc-bridge-hub-polkadot.luckyfriday.io',
       OnFinality: 'wss://bridgehub-polkadot.api.onfinality.io/public-ws',
       Parity: 'wss://polkadot-bridge-hub-rpc.polkadot.io',
-      RadiumBlock: 'wss://bridgehub-polkadot.public.curie.radiumblock.co/ws'
-      // Stakeworld: 'wss://rpc-bridge-hub-polkadot.stakeworld.io'
+      // RadiumBlock: 'wss://bridgehub-polkadot.public.curie.radiumblock.co/ws',
+      Spectrum: 'wss://spectrum-03.simplystaking.xyz/cG9sa2Fkb3QtMDMtOTFkMmYwZGYtcG9sa2Fkb3Q/mgX--uWlEtmNKw/polkadotbridgehub/mainnet/',
+      Stakeworld: 'wss://rpc-bridge-hub-polkadot.stakeworld.io'
     },
     relayName: 'polkadot',
     teleport: [-1, 1000],
@@ -964,18 +945,32 @@ export const prodParasPolkadotCommon: EndpointOption[] = [
     }
   },
   {
+    info: 'polkadotBulletin',
+    isPeopleForIdentity: true,
+    paraId: 1010,
+    providers: {
+      LuckyFriday: 'wss://rpc-bulletin.luckyfriday.io',
+      Parity: 'wss://bulletin-rpc.polkadot.io',
+      Spectrum: 'wss://spectrum-03.simplystaking.xyz/cG9sa2Fkb3QtMDMtOTFkMmYwZGYtcG9sa2Fkb3Q/9QbAeudedsupNA/polkadotbulletin/mainnet/'
+    },
+    relayName: 'polkadot',
+    teleport: [-1, 1000],
+    text: 'Bulletin',
+    ui: {
+      color: '#6B2D84',
+      logo: chainsBulletinSVG
+    }
+  },
+  {
     info: 'polkadotCollectives',
     isPeopleForIdentity: true,
     paraId: 1001,
     providers: {
       Dwellir: 'wss://collectives-polkadot-rpc.n.dwellir.com',
-      'Dwellir Tunisia': 'wss://polkadot-collectives-rpc-tn.dwellir.com',
-      IBP1: 'wss://collectives-polkadot.ibp.network',
-      IBP2: 'wss://collectives-polkadot.dotters.network',
       LuckyFriday: 'wss://rpc-collectives-polkadot.luckyfriday.io',
       OnFinality: 'wss://collectives.api.onfinality.io/public-ws',
-      Parity: 'wss://polkadot-collectives-rpc.polkadot.io',
-      RadiumBlock: 'wss://collectives.public.curie.radiumblock.co/ws'
+      Parity: 'wss://polkadot-collectives-rpc.polkadot.io'
+      // RadiumBlock: 'wss://collectives.public.curie.radiumblock.co/ws'
       // Stakeworld: 'wss://rpc-collectives-polkadot.stakeworld.io'
     },
     relayName: 'polkadot',
@@ -993,11 +988,10 @@ export const prodParasPolkadotCommon: EndpointOption[] = [
     paraId: 1005,
     providers: {
       Dwellir: 'wss://coretime-polkadot-rpc.n.dwellir.com',
-      IBP1: 'wss://coretime-polkadot.ibp.network',
-      IBP2: 'wss://coretime-polkadot.dotters.network',
       LuckyFriday: 'wss://rpc-coretime-polkadot.luckyfriday.io',
       OnFinality: 'wss://coretime-polkadot.api.onfinality.io/public-ws',
       Parity: 'wss://polkadot-coretime-rpc.polkadot.io'
+      // RadiumBlock: 'wss://coretime-polkadot.public.curie.radiumblock.co/ws'
       // Stakeworld: 'wss://rpc-coretime-polkadot.stakeworld.io'
     },
     relayName: 'polkadot',
@@ -1012,13 +1006,12 @@ export const prodParasPolkadotCommon: EndpointOption[] = [
     paraId: 1004,
     providers: {
       Dwellir: 'wss://people-polkadot-rpc.n.dwellir.com',
-      IBP1: 'wss://people-polkadot.ibp.network',
-      IBP2: 'wss://people-polkadot.dotters.network',
+      Helixstreet: 'wss://rpc-people-polkadot.helixstreet.io',
       LuckyFriday: 'wss://rpc-people-polkadot.luckyfriday.io',
       OnFinality: 'wss://people-polkadot.api.onfinality.io/public-ws',
-      Parity: 'wss://polkadot-people-rpc.polkadot.io'
-      // RadiumBlock: 'wss://people-polkadot.public.curie.radiumblock.co/ws', // https://github.com/polkadot-js/apps/issues/11791
-      // Stakeworld: 'wss://rpc-people-polkadot.stakeworld.io'
+      Parity: 'wss://polkadot-people-rpc.polkadot.io',
+      // RadiumBlock: 'wss://people-polkadot.public.curie.radiumblock.co/ws'
+      Stakeworld: 'wss://rpc-people-polkadot.stakeworld.io'
     },
     relayName: 'polkadot',
     teleport: [-1, 1000],
@@ -1046,18 +1039,16 @@ export const prodRelayPolkadot: EndpointOption = {
     // 'Geometry Labs': 'wss://polkadot.geometry.io/websockets', // https://github.com/polkadot-js/apps/pull/6746
     // 'Automata 1RPC': 'wss://1rpc.io/dot',
     Dwellir: 'wss://polkadot-rpc.n.dwellir.com',
-    'Dwellir Tunisia': 'wss://polkadot-rpc-tn.dwellir.com',
+    'Gatotech Unlimited': 'wss://polkadot.gatotech.network',
     Helixstreet: 'wss://rpc-polkadot.helixstreet.io',
-    IBP1: 'wss://polkadot.ibp.network',
-    IBP2: 'wss://polkadot.dotters.network',
     LuckyFriday: 'wss://rpc-polkadot.luckyfriday.io',
     OnFinality: 'wss://polkadot.api.onfinality.io/public-ws',
-    // 'Permanence DAO EU': 'wss://polkadot.rpc.permanence.io', // https://github.com/polkadot-js/apps/issues/12078
-    RadiumBlock: 'wss://polkadot.public.curie.radiumblock.co/ws',
+    // RadiumBlock: 'wss://polkadot.public.curie.radiumblock.co/ws',
     // RockX: 'wss://rockx-dot.w3node.com/polka-public-dot/ws', // https://github.com/polkadot-js/apps/issues/11439
-    'Simply Staking': 'wss://spectrum-03.simplystaking.xyz/cG9sa2Fkb3QtMDMtOTFkMmYwZGYtcG9sa2Fkb3Q/LjwBJpV3dIKyWQ/polkadot/mainnet/',
-    Stakeworld: 'wss://rpc-polkadot.stakeworld.io',
+    Spectrum: 'wss://spectrum-03.simplystaking.xyz/cG9sa2Fkb3QtMDMtOTFkMmYwZGYtcG9sa2Fkb3Q/LjwBJpV3dIKyWQ/polkadot/mainnet/',
+    // Stakeworld: 'wss://rpc-polkadot.stakeworld.io',
     SubQuery: 'wss://polkadot.rpc.subquery.network/public/ws',
+    interweb: 'wss://rpc.interweb-it.com/polkadot',
     'light client': 'light://substrate-connect/polkadot'
   },
   teleport: getTeleports(prodParasPolkadotCommon),

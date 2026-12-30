@@ -4,7 +4,7 @@
 import type { EndpointOption } from './types.js';
 
 import { WESTEND_GENESIS } from '../api/constants.js';
-import { chainsPeopleWestendSVG, chainsStandardPNG } from '../ui/logos/chains/index.js';
+import { chainsBulletinSVG, chainsPeopleWestendSVG, chainsStandardPNG } from '../ui/logos/chains/index.js';
 import { assetsCfgSVG, assetsIntrSVG, assetsKarSVG, assetsTeerSVG, assetsWndSVG } from '../ui/logos/assets/index.js';
 import { nodesAssetHubSVG, nodesBridgeHubSVG, nodesCoretimeSVG, nodesKhalaSVG, nodesKylinPNG, nodesMoonshadowPNG } from '../ui/logos/nodes/index.js';
 import { squareBridgeHubTestnetSVG, squareWestendTestnetSVG, squareWestmintTestnetSVG } from '../ui/logos/square/index.js';
@@ -18,6 +18,18 @@ import { getTeleports } from './util.js';
 //
 // IMPORTANT: Alphabetical based on text
 export const testParasWestend: Omit<EndpointOption, 'teleport'>[] = [
+  {
+    info: 'bulletin',
+    paraId: 2487,
+    providers: {
+      Parity: 'wss://westend-bulletin-rpc.polkadot.io'
+    },
+    text: 'Bulletin (Westend)',
+    ui: {
+      color: '#6B2D84',
+      logo: chainsBulletinSVG
+    }
+  },
   {
     info: 'charcoal',
     paraId: 2086,
@@ -64,7 +76,7 @@ export const testParasWestend: Omit<EndpointOption, 'teleport'>[] = [
       logo: nodesMoonshadowPNG
     }
   },
-   {
+  {
     info: 'westendPenpal',
     isPeopleForIdentity: true,
     paraId: 2042,
@@ -128,19 +140,18 @@ export const testParasWestend: Omit<EndpointOption, 'teleport'>[] = [
 export const testParasWestendCommon: EndpointOption[] = [
   {
     info: 'WestendAssetHub',
+    isPeopleForIdentity: true,
     paraId: 1000,
     providers: {
-      'IBP-GeoDNS1': 'wss://sys.ibp.network/westmint',
-      'IBP-GeoDNS2': 'wss://sys.dotters.network/westmint',
-      // eslint-disable-next-line sort-keys
-      Dwellir: 'wss://westmint-rpc.dwellir.com',
-      'Dwellir Tunisia': 'wss://westmint-rpc-tn.dwellir.com',
+      Dwellir: 'wss://asset-hub-westend-rpc.n.dwellir.com',
       // OnFinality: 'wss://westmint.api.onfinality.io/public-ws', // https://github.com/polkadot-js/apps/issues/9955
-      Parity: 'wss://westend-asset-hub-rpc.polkadot.io',
+      Parity: 'wss://westend-asset-hub-rpc.polkadot.io'
+      // 'Permanence DAO EU': 'wss://asset-hub-westend.rpc.permanence.io'
       // Stakeworld: 'wss://wnd-rpc.stakeworld.io/assethub'
     },
-    teleport: [-1],
-    text: 'AssetHub',
+    relayName: 'westend',
+    teleport: [-1, 1002, 1001, 1005, 1004],
+    text: 'Asset Hub',
     ui: {
       color: '#77bb77',
       logo: nodesAssetHubSVG,
@@ -149,16 +160,16 @@ export const testParasWestendCommon: EndpointOption[] = [
   },
   {
     info: 'westendBridgeHub',
+    isPeopleForIdentity: true,
     paraId: 1002,
     providers: {
-      Dwellir: 'wss://westend-bridge-hub-rpc.dwellir.com',
-      'Dwellir Tunisia': 'wss://westend-bridge-hub-rpc-tn.dwellir.com',
-      'IBP-GeoDNS1': 'wss://sys.ibp.network/bridgehub-westend',
-      'IBP-GeoDNS2': 'wss://sys.dotters.network/bridgehub-westend',
+      Dwellir: 'wss://bridge-hub-westend-rpc.n.dwellir.com',
       // OnFinality: 'wss://bridgehub-westend.api.onfinality.io/public-ws', // https://github.com/polkadot-js/apps/issues/9960
       Parity: 'wss://westend-bridge-hub-rpc.polkadot.io'
     },
-    text: 'BridgeHub',
+    relayName: 'westend',
+    teleport: [-1, 1000],
+    text: 'Bridge Hub',
     ui: {
       logo: nodesBridgeHubSVG,
       logoSquare: squareBridgeHubTestnetSVG
@@ -166,15 +177,14 @@ export const testParasWestendCommon: EndpointOption[] = [
   },
   {
     info: 'westendCollectives',
+    isPeopleForIdentity: true,
     paraId: 1001,
     providers: {
-      Dwellir: 'wss://westend-collectives-rpc.dwellir.com',
-      'Dwellir Tunisia': 'wss://westend-collectives-rpc-tn.dwellir.com',
-      'IBP-GeoDNS1': 'wss://sys.ibp.network/collectives-westend',
-      'IBP-GeoDNS2': 'wss://sys.dotters.network/collectives-westend',
+      Dwellir: 'wss://collectives-westend-rpc.n.dwellir.com',
       Parity: 'wss://westend-collectives-rpc.polkadot.io'
     },
-    teleport: [-1],
+    relayName: 'westend',
+    teleport: [-1, 1000],
     text: 'Collectives',
     ui: {
       color: '#e6777a',
@@ -183,13 +193,14 @@ export const testParasWestendCommon: EndpointOption[] = [
   },
   {
     info: 'westendCoretime',
+    isPeopleForIdentity: true,
     paraId: 1005,
     providers: {
-      'IBP-GeoDNS1': 'wss://sys.ibp.network/coretime-westend',
-      'IBP-GeoDNS2': 'wss://sys.dotters.network/coretime-westend',
+      Dwellir: 'wss://coretime-westend-rpc.n.dwellir.com',
       Parity: 'wss://westend-coretime-rpc.polkadot.io'
     },
-    teleport: [-1],
+    relayName: 'westend',
+    teleport: [-1, 1000],
     text: 'Coretime',
     ui: {
       logo: nodesCoretimeSVG
@@ -197,13 +208,15 @@ export const testParasWestendCommon: EndpointOption[] = [
   },
   {
     info: 'westendPeople',
+    isPeople: true,
+    isPeopleForIdentity: false,
     paraId: 1004,
     providers: {
-      'IBP-GeoDNS1': 'wss://sys.ibp.network/people-westend',
-      'IBP-GeoDNS2': 'wss://sys.dotters.network/people-westend',
+      Dwellir: 'wss://people-westend-rpc.n.dwellir.com',
       Parity: 'wss://westend-people-rpc.polkadot.io'
     },
-    teleport: [-1],
+    relayName: 'westend',
+    teleport: [-1, 1000],
     text: 'People',
     ui: {
       color: '#f19135',
@@ -216,25 +229,23 @@ export const testRelayWestend: EndpointOption = {
   dnslink: 'westend',
   genesisHash: WESTEND_GENESIS,
   info: 'westend',
+  isPeopleForIdentity: true,
+  isRelay: true,
   linked: [
     ...testParasWestendCommon,
     ...testParasWestend
   ],
   providers: {
-    Blockops: 'wss://westend-rpc.blockops.network/ws', // https://github.com/polkadot-js/apps/issues/9840
-    Dwellir: 'wss://westend-rpc.dwellir.com',
-    'Dwellir Tunisia': 'wss://westend-rpc-tn.dwellir.com',
-    'IBP-GeoDNS1': 'wss://rpc.ibp.network/westend',
-    'IBP-GeoDNS2': 'wss://rpc.dotters.network/westend',
-    LuckyFriday: 'wss://rpc-westend.luckyfriday.io',
+    Dwellir: 'wss://westend-rpc.n.dwellir.com',
+    // LuckyFriday: 'wss://rpc-westend.luckyfriday.io', // https://github.com/polkadot-js/apps/issues/10728
     OnFinality: 'wss://westend.api.onfinality.io/public-ws',
     Parity: 'wss://westend-rpc.polkadot.io',
-    RadiumBlock: 'wss://westend.public.curie.radiumblock.co/ws',
+    // RadiumBlock: 'wss://rpc.public.curie.radiumblock.xyz/ws-westend',
     // Stakeworld: 'wss://wnd-rpc.stakeworld.io',
     'light client': 'light://substrate-connect/westend'
   },
   teleport: getTeleports(testParasWestendCommon),
-  text: 'Westend',
+  text: 'Westend Relay',
   ui: {
     color: '#da68a7',
     identityIcon: 'polkadot',
