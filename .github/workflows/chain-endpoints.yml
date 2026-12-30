@@ -20,8 +20,6 @@ jobs:
     - run: corepack enable
 
     - name: check
-      env:
-        CI_LOG: 123
       run: |
         yarn install --immutable | grep -v 'YN0013'
         set -o pipefail
