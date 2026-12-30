@@ -5,9 +5,9 @@ import type { EndpointOption } from './types.js';
 
 import { KUSAMA_GENESIS } from '../api/constants.js';
 import { chainsAbandPNG, chainsAcurastPNG, chainsDorafactoryPNG, chainsGmJPEG, chainsListenPNG, chainsPeopleKusamaSVG, chainsQpnPNG, chainsRiodefiPNG, chainsUnorthodoxPNG } from '../ui/logos/chains/index.js';
-import { assetsAirSVG, assetsAmpeSVG, assetsBajuSVG, assetsBncSVG, assetsBridgeSVG, assetsBsxSVG, assetsCrabSVG, assetsGensSVG, assetsImbuSVG, assetsKabSVG, assetsKarSVG, assetsKicoSVG, assetsKintSVG, assetsKmaSVG, assetsKrestSVG, assetsKsmSVG, assetsLksmSVG, assetsMovrSVG, assetsParaSVG, assetsPhaSVG, assetsPicaSVG, assetsSdnSVG, assetsSubSVG, assetsTnkrSVG, assetsTntSVG, assetsTurSVG, assetsXrtSVG } from '../ui/logos/assets/index.js';
+import { assetsAirSVG, assetsAmpeSVG, assetsBajuSVG, assetsBncSVG, assetsBridgeSVG, assetsBsxSVG, assetsGensSVG, assetsImbuSVG, assetsKabSVG, assetsKarSVG, assetsKicoSVG, assetsKintSVG, assetsKmaSVG, assetsKrestSVG, assetsKsmSVG, assetsLksmSVG, assetsMovrSVG, assetsParaSVG, assetsPhaSVG, assetsPicaSVG, assetsSdnSVG, assetsSubSVG, assetsTnkrSVG, assetsTntSVG, assetsTurSVG, assetsXrtSVG } from '../ui/logos/assets/index.js';
 import { nodesApronPNG, nodesAresMarsPNG, nodesBitcountryPNG, nodesCoretimeKusamaSVG, nodesCurioSVG, nodesDatahighwayPNG, nodesEncointerBlueSVG, nodesHyperbridgePNG, nodesIpciSVG, nodesKrestPNG, nodesPolkasmithSVG, nodesQuartzPNG, nodesRegionxPNG, nodesShadowSVG, nodesSnowPNG, nodesSoraSubstrateSVG, nodesSubgameSVG, nodesTrustbasePNG, nodesXodePNG, nodesYerbanetworkPNG, nodesZeroSVG } from '../ui/logos/nodes/index.js';
-import { squareAltairSVG, squareAmplitudeSVG, squareApronSVG, squareAresSVG, squareBajunSVG, squareBasiliskSVG, squareBitCountryPioneerSVG, squareCalamariSVG, squareCrabSVG, squareCrustShadowSVG, squareDoraFactorySVG, squareEncointerSVG, squareGenshiroSVG, squareGmSVG, squareImbueSVG, squareKabochaSVG, squareKaruraSVG, squareKhalaSVG, squareKicoSVG, squareKintsugiTestnetSVG, squareKrestSVG, squareKusamaAssetHubSVG, squareKusamaBridgeHubSVG, squareKusamaSVG, squareLoomSVG, squareMoonriverSVG, squareParallelHeikoSVG, squarePicassoSVG, squarePichiuSVG, squareQuartzSVG, squareRobonomicsSVG, squareSakuraSVG, squareShidenSVG, squareSnowSVG, squareSoraSVG, squareTinkernetSVG, squareTuringSVG } from '../ui/logos/square/index.js';
+import { squareAltairSVG, squareAmplitudeSVG, squareApronSVG, squareAresSVG, squareBajunSVG, squareBasiliskSVG, squareBitCountryPioneerSVG, squareCalamariSVG, squareCrustShadowSVG, squareDoraFactorySVG, squareEncointerSVG, squareGenshiroSVG, squareGmSVG, squareImbueSVG, squareKabochaSVG, squareKaruraSVG, squareKhalaSVG, squareKicoSVG, squareKintsugiTestnetSVG, squareKrestSVG, squareKusamaAssetHubSVG, squareKusamaBridgeHubSVG, squareKusamaSVG, squareLoomSVG, squareMoonriverSVG, squareParallelHeikoSVG, squarePicassoSVG, squarePichiuSVG, squareQuartzSVG, squareRobonomicsSVG, squareSakuraSVG, squareShidenSVG, squareSnowSVG, squareSoraSVG, squareTinkernetSVG, squareTuringSVG } from '../ui/logos/square/index.js';
 import { getTeleports } from './util.js';
 
 // The available endpoints that will show in the dropdown. For the most part (with the exception of
@@ -136,22 +136,6 @@ export const prodParasKusama: Omit<EndpointOption, 'teleport'>[] = [
     }
   },
   {
-    homepage: 'https://crab.network',
-    info: 'crab',
-    paraId: 2105,
-    providers: {
-      Darwinia: 'wss://crab-rpc.darwinia.network/'
-      // Dcdao: 'wss://crab-rpc.dcdao.box', // https://github.com/polkadot-js/apps/issues/11232
-      // Dwellir: 'wss://darwiniacrab-rpc.n.dwellir.com' // https://github.com/polkadot-js/apps/issues/11965
-    },
-    text: 'Crab',
-    ui: {
-      color: '#512DBC',
-      logo: assetsCrabSVG,
-      logoSquare: squareCrabSVG
-    }
-  },
-  {
     homepage: 'https://crust.network/',
     info: 'shadow',
     paraId: 2012,
@@ -186,7 +170,7 @@ export const prodParasKusama: Omit<EndpointOption, 'teleport'>[] = [
     info: 'curio',
     paraId: 3339,
     providers: {
-      // Curio: 'wss://parachain.curioinvest.com/' // https://github.com/polkadot-js/apps/issues/11809
+      Curio: 'wss://parachain.curioinvest.com/'
     },
     text: 'Curio',
     ui: {
@@ -503,10 +487,10 @@ export const prodParasKusama: Omit<EndpointOption, 'teleport'>[] = [
     paraId: 2023,
     providers: {
       Allnodes: 'wss://moonriver-rpc.publicnode.com',
-      // Dwellir: 'wss://moonriver-rpc.n.dwellir.com', // https://github.com/polkadot-js/apps/issues/11935
+      Dwellir: 'wss://moonriver-rpc.n.dwellir.com',
       'Moonbeam Foundation': 'wss://wss.api.moonriver.moonbeam.network',
       OnFinality: 'wss://moonriver.api.onfinality.io/public-ws',
-      RadiumBlock: 'wss://moonriver.public.curie.radiumblock.co/ws',
+      // RadiumBlock: 'wss://moonriver.public.curie.radiumblock.co/ws',
       UnitedBloc: 'wss://moonriver.unitedbloc.com'
     },
     text: 'Moonriver',
@@ -717,7 +701,7 @@ export const prodParasKusama: Omit<EndpointOption, 'teleport'>[] = [
       // Blast: 'wss://shiden.public.blastapi.io', // https://github.com/polkadot-js/apps/issues/11610
       Dwellir: 'wss://shiden-rpc.n.dwellir.com',
       OnFinality: 'wss://shiden.api.onfinality.io/public-ws',
-      RadiumBlock: 'wss://shiden.public.curie.radiumblock.co/ws',
+      // RadiumBlock: 'wss://shiden.public.curie.radiumblock.co/ws',
       'light client': 'light://substrate-connect/kusama/shiden'
     },
     text: 'Shiden',
@@ -907,13 +891,10 @@ export const prodParasKusamaCommon: EndpointOption[] = [
     paraId: 1000,
     providers: {
       Dwellir: 'wss://asset-hub-kusama-rpc.n.dwellir.com',
-      'Dwellir Tunisia': 'wss://statemine-rpc-tn.dwellir.com',
-      IBP1: 'wss://asset-hub-kusama.ibp.network',
-      IBP2: 'wss://asset-hub-kusama.dotters.network',
       LuckyFriday: 'wss://rpc-asset-hub-kusama.luckyfriday.io',
       OnFinality: 'wss://assethub-kusama.api.onfinality.io/public-ws',
-      Parity: 'wss://kusama-asset-hub-rpc.polkadot.io',
-      RadiumBlock: 'wss://statemine.public.curie.radiumblock.co/ws'
+      Parity: 'wss://kusama-asset-hub-rpc.polkadot.io'
+      // RadiumBlock: 'wss://statemine.public.curie.radiumblock.co/ws'
       // Stakeworld: 'wss://rpc-assethub-kusama.stakeworld.io'
     },
     relayName: 'kusama',
@@ -931,13 +912,11 @@ export const prodParasKusamaCommon: EndpointOption[] = [
     paraId: 1002,
     providers: {
       Dwellir: 'wss://bridge-hub-kusama-rpc.n.dwellir.com',
-      'Dwellir Tunisia': 'wss://kusama-bridge-hub-rpc-tn.dwellir.com',
-      IBP1: 'wss://bridge-hub-kusama.ibp.network',
-      IBP2: 'wss://bridge-hub-kusama.dotters.network',
       LuckyFriday: 'wss://rpc-bridge-hub-kusama.luckyfriday.io',
       OnFinality: 'wss://bridgehub-kusama.api.onfinality.io/public-ws',
       Parity: 'wss://kusama-bridge-hub-rpc.polkadot.io',
-      RadiumBlock: 'wss://bridgehub-kusama.public.curie.radiumblock.co/ws'
+      // RadiumBlock: 'wss://bridgehub-kusama.public.curie.radiumblock.co/ws',
+      Spectrum: 'wss://spectrum-03.simplystaking.xyz/cG9sa2Fkb3QtMDMtOTFkMmYwZGYtcG9sa2Fkb3Q/balkpUVauqyv8g/kusamabridgehub/mainnet/'
       // Stakeworld: 'wss://rpc-bridgehub-kusama.stakeworld.io'
     },
     relayName: 'kusama',
@@ -954,8 +933,6 @@ export const prodParasKusamaCommon: EndpointOption[] = [
     paraId: 1005,
     providers: {
       Dwellir: 'wss://coretime-kusama-rpc.n.dwellir.com',
-      IBP1: 'wss://coretime-kusama.ibp.network',
-      IBP2: 'wss://coretime-kusama.dotters.network',
       LuckyFriday: 'wss://rpc-coretime-kusama.luckyfriday.io',
       OnFinality: 'wss://coretime-kusama.api.onfinality.io/public-ws',
       Parity: 'wss://kusama-coretime-rpc.polkadot.io'
@@ -977,8 +954,6 @@ export const prodParasKusamaCommon: EndpointOption[] = [
     providers: {
       Dwellir: 'wss://encointer-kusama-rpc.n.dwellir.com',
       'Encointer Association': 'wss://kusama.api.encointer.org',
-      IBP1: 'wss://encointer-kusama.ibp.network',
-      IBP2: 'wss://encointer-kusama.dotters.network',
       LuckyFriday: 'wss://rpc-encointer-kusama.luckyfriday.io'
       // OnFinality: 'wss://encointer.api.onfinality.io/public-ws', // https://github.com/polkadot-js/apps/issues/9986
       // Stakeworld: 'wss://ksm-rpc.stakeworld.io/encointer'
@@ -1000,11 +975,10 @@ export const prodParasKusamaCommon: EndpointOption[] = [
     providers: {
       Dwellir: 'wss://people-kusama-rpc.n.dwellir.com',
       Helixstreet: 'wss://rpc-people-kusama.helixstreet.io',
-      IBP1: 'wss://people-kusama.ibp.network',
-      IBP2: 'wss://people-kusama.dotters.network',
       LuckyFriday: 'wss://rpc-people-kusama.luckyfriday.io',
       OnFinality: 'wss://people-kusama.api.onfinality.io/public-ws',
       Parity: 'wss://kusama-people-rpc.polkadot.io'
+      // RadiumBlock: 'wss://people-kusama.public.curie.radiumblock.co/ws'
       // Stakeworld: 'wss://rpc-people-kusama.stakeworld.io'
     },
     relayName: 'kusama',
@@ -1033,15 +1007,14 @@ export const prodRelayKusama: EndpointOption = {
     // 'Automata 1RPC': 'wss://1rpc.io/ksm',
     Allnodes: 'wss://kusama-rpc.publicnode.com',
     Dwellir: 'wss://kusama-rpc.n.dwellir.com',
-    'Dwellir Tunisia': 'wss://kusama-rpc-tn.dwellir.com',
+    'Gatotech Unlimited': 'wss://kusama.gatotech.network',
     Helixstreet: 'wss://rpc-kusama.helixstreet.io',
-    IBP1: 'wss://kusama.ibp.network',
-    IBP2: 'wss://kusama.dotters.network',
     LuckyFriday: 'wss://rpc-kusama.luckyfriday.io',
     OnFinality: 'wss://kusama.api.onfinality.io/public-ws',
-    RadiumBlock: 'wss://kusama.public.curie.radiumblock.co/ws',
+    // RadiumBlock: 'wss://kusama.public.curie.radiumblock.co/ws',
     // RockX: 'wss://rockx-ksm.w3node.com/polka-public-ksm/ws', // https://github.com/polkadot-js/apps/issues/11477
-    Stakeworld: 'wss://rpc-kusama.stakeworld.io',
+    Spectrum: 'wss://spectrum-03.simplystaking.xyz/cG9sa2Fkb3QtMDMtOTFkMmYwZGYtcG9sa2Fkb3Q/QXq7QZ6Q60NDzA/kusama/mainnet/',
+    // Stakeworld: 'wss://rpc-kusama.stakeworld.io',
     // SubQuery: 'wss://kusama.rpc.subquery.network/public/ws', https://github.com/polkadot-js/apps/issues/11026
     'light client': 'light://substrate-connect/kusama'
   },

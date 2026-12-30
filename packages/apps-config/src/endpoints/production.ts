@@ -3,13 +3,31 @@
 
 import type { EndpointOption } from './types.js';
 
-import { chainsChainflipPNG, chainsDebioSVG, chainsFragnovaPNG, chainsLogionPNG, chainsSpannerPNG, chainsVtbPNG } from '../ui/logos/chains/index.js';
-import { assetsAzeroSVG, assetsBncSVG, assetsCapsSVG, assetsCereSVG, assetsCfgSVG, assetsCruSVG, assetsCtcSVG, assetsDockSVG, assetsEdgSVG, assetsEnjSVG, assetsHmndSVG, assetsJoySVG, assetsJurSVG, assetsMyriaSVG, assetsNodlSVG, assetsP3dSVG, assetsPdexSVG, assetsPolyxSVG, assetsSubSVG, assetsTaoSVG, assetsVaraSVG, assetsXrtSVG } from '../ui/logos/assets/index.js';
-import { nodesAresOdysseySVG, nodesAutomataPNG, nodesChainxSVG, nodesCompetitorsClubPNG, nodesCrownSterlingPNG, nodesDatahighwayPNG, nodesHanyonycashPNG, nodesInnovatorPNG, nodesKulupuSVG, nodesKusariSVG, nodesMathSVG, nodesMinixPNG, nodesNftmartPNG, nodesRiochainSVG, nodesSherpaxPNG, nodesSoraSubstrateSVG, nodesStafiPNG, nodesSubgameSVG, nodesSwapdexSVG, nodesUniartsPNG, nodesUnitnetworkPNG } from '../ui/logos/nodes/index.js';
-import { square3dPassSVG, squareAlephZeroSVG, squareAresSVG, squareBifrostPolkadotSVG, squareBittensorSVG, squareCentrifugeSVG, squareChainXSVG, squareCrustStandaloneSVG, squareDeBioSVG, squareDockSVG, squareEdgewareSVG, squareEfinitySVG, squareJoystreamSVG, squareJurSVG, squareKulupuSVG, squareLogionSVG, squareMyriadSVG, squarePolkadexSVG, squarePolymeshSVG, squareSoraSVG, squareTernoaAlphanetSVG, squareVaraSVG } from '../ui/logos/square/index.js';
+import { ZKVERIFY_GENESIS } from '../api/constants.js';
+
+import { chainsAnalogSVG, chainsChainflipPNG, chainsCommuneaiPNG, chainsDebioSVG, chainsFragnovaPNG, chainsLiberlandPNG, chainsLogionPNG, chainsSpannerPNG, chainsTanglePNG, chainsTorusPNG, chainsVtbPNG } from '../ui/logos/chains/index.js';
+import { assetsBncSVG, assetsCapsSVG, assetsCereSVG, assetsCfgSVG, assetsCruSVG, assetsCtcSVG, assetsDockSVG, assetsEdgSVG, assetsEnjSVG, assetsHmndSVG, assetsJoySVG, assetsJurSVG, assetsMyriaSVG, assetsNodlSVG, assetsP3dSVG, assetsPdexSVG, assetsPolyxSVG, assetsSubSVG, assetsTaoSVG, assetsVaraSVG, assetsXrtSVG } from '../ui/logos/assets/index.js';
+import { nodesAresOdysseySVG, nodesAutonomysPNG, nodesChainxSVG, nodesCompetitorsClubPNG, nodesCrownSterlingPNG, nodesDatahighwayPNG, nodesElysiumPNG, nodesHanyonycashPNG, nodesInnovatorPNG, nodesKulupuSVG, nodesKusariSVG, nodesMathSVG, nodesMinixPNG, nodesNftmartPNG, nodesRiochainSVG, nodesSherpaxPNG, nodesSoraSubstrateSVG, nodesStafiPNG, nodesSubgameSVG, nodesSwapdexSVG, nodesTanssiSVG, nodesTscsPNG, nodesUniartsPNG, nodesUnitnetworkPNG, nodesVFlowPNG, nodesZkVerifyPNG } from '../ui/logos/nodes/index.js';
+import { square3dPassSVG, squareAresSVG, squareBifrostPolkadotSVG, squareBittensorSVG, squareCentrifugeSVG, squareChainXSVG, squareCrustStandaloneSVG, squareDeBioSVG, squareDockSVG, squareEdgewareSVG, squareEfinitySVG, squareJoystreamSVG, squareJurSVG, squareKulupuSVG, squareLogionSVG, squareMyriadSVG, squarePolkadexSVG, squarePolymeshSVG, squareSoraSVG, squareTernoaAlphanetSVG, squareVaraSVG } from '../ui/logos/square/index.js';
 
 export * from './productionRelayKusama.js';
 export * from './productionRelayPolkadot.js';
+
+export const zkVerifyParas: Omit<EndpointOption, 'teleport'>[] = [
+  {
+    info: 'VFlow',
+    paraId: 1,
+    providers: {
+      zkVerify: 'wss://vflow-rpc.zkverify.io'
+    },
+    relayName: 'zkVerify',
+    text: 'VFlow',
+    ui: {
+      color: '#5C72FF',
+      logo: nodesVFlowPNG
+    }
+  }
+];
 
 // The available endpoints that will show in the dropdown. For the most part (with the exception of
 // Polkadot) we try to keep this to live chains only, with RPCs hosted by the community/chain vendor
@@ -22,7 +40,8 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
   {
     info: '3dpass',
     providers: {
-      '3dpass': 'wss://rpc2.3dpass.org'
+      '3dpass': 'wss://rpc.3dpass.org',
+      Lzmz: 'wss://rpc.p3d.top'
     },
     text: '3DPass',
     ui: {
@@ -32,23 +51,22 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
     }
   },
   {
-    info: 'aleph',
+    homepage: 'https://analog.one',
+    info: 'analog-timechain',
     providers: {
-      'Aleph Zero Foundation': 'wss://ws.azero.dev',
-      Dwellir: 'wss://aleph-zero-rpc.dwellir.com',
-      OnFinality: 'wss://aleph-zero.api.onfinality.io/public-ws'
+      'Analog One': 'wss://rpc.timechain.analog.one'
     },
-    text: 'Aleph Zero',
+    text: 'Analog Timechain',
     ui: {
-      color: '#00CCAB',
-      logo: assetsAzeroSVG,
-      logoSquare: squareAlephZeroSVG
+      color: '#5d3ef8',
+      identityIcon: 'beachball',
+      logo: chainsAnalogSVG
     }
   },
   {
     info: 'Ares Odyssey',
     providers: {
-      'Ares Protocol': 'wss://odyssey.aresprotocol.io'
+      // 'Ares Protocol': 'wss://odyssey.aresprotocol.io' // https://github.com/polkadot-js/apps/issues/10411
     },
     text: 'Ares Odyssey',
     ui: {
@@ -58,15 +76,26 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
     }
   },
   {
-    info: 'automata',
+    info: 'autonomys-mainnet',
     providers: {
-      'Automata Network': 'wss://api.ata.network',
-      OnFinality: 'wss://automata.api.onfinality.io/public-ws'
+      Foundation: 'wss://rpc.mainnet.subspace.foundation/ws',
+      Labs: 'wss://rpc.mainnet.autonomys.xyz/ws'
     },
-    text: 'Automata',
+    text: 'Autonomys',
     ui: {
-      color: '#EC7032',
-      logo: nodesAutomataPNG
+      color: '#5870B3',
+      logo: nodesAutonomysPNG
+    }
+  },
+  {
+    info: 'autonomys-mainnet-evm',
+    providers: {
+      Labs: 'wss://auto-evm.mainnet.autonomys.xyz/ws'
+    },
+    text: 'Autonomys EVM',
+    ui: {
+      color: '#5870B3',
+      logo: nodesAutonomysPNG
     }
   },
   {
@@ -85,6 +114,8 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
   {
     info: 'bittensor',
     providers: {
+      'Latent Holdings (Lite)': 'wss://lite.sub.latent.to:443',
+      'OnFinality (Archive)': 'wss://bittensor-finney.api.onfinality.io/public-ws',
       'Opentensor Fdn (Archive)': 'wss://entrypoint-finney.opentensor.ai:443'
     },
     text: 'Bittensor',
@@ -142,6 +173,18 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
     }
   },
   {
+    info: 'communeai',
+    providers: {
+      // Bitconnect: 'wss://commune-api-node-1.communeai.net' // https://github.com/polkadot-js/apps/issues/11950
+      // OnFinality: 'wss://commune.api.onfinality.io/public-ws'
+    },
+    text: 'Commune AI',
+    ui: {
+      color: '#060606',
+      logo: chainsCommuneaiPNG
+    }
+  },
+  {
     info: 'competitors-club',
     providers: {
       // 'Competitors Club': 'wss://node0.competitors.club/wss' // https://github.com/polkadot-js/apps/issues/8263
@@ -155,7 +198,7 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
   {
     info: 'creditcoin',
     providers: {
-      'Creditcoin Foundation': 'wss://mainnet.creditcoin.network/ws'
+      'Creditcoin Foundation': 'wss://mainnet3.creditcoin.network'
     },
     text: 'Creditcoin',
     ui: {
@@ -166,7 +209,7 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
   {
     info: 'crown-sterling',
     providers: {
-      'Crown Sterling': 'wss://blockchain.crownsterling.io'
+      // 'Crown Sterling': 'wss://blockchain.crownsterling.io' https://github.com/polkadot-js/apps/issues/10289
     },
     text: 'Crown Sterling',
     ui: {
@@ -178,7 +221,9 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
     info: 'crust',
     providers: {
       'Crust Network': 'wss://rpc.crust.network',
-      Dwellir: 'wss://crust-mainnet-rpc.dwellir.com',
+      'Crust Network APP': 'wss://rpc.crustnetwork.app',
+      'Crust Network CC': 'wss://rpc.crustnetwork.cc',
+      'Crust Network XYZ': 'wss://rpc.crustnetwork.xyz',
       OnFinality: 'wss://crust.api.onfinality.io/public-ws'
     },
     text: 'Crust Network',
@@ -192,7 +237,7 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
     info: 'debio',
     providers: {
       // DeBio: 'wss://ws-rpc.debio.network', // https://github.com/polkadot-js/apps/issues/10118
-      Octopus: 'wss://gateway.mainnet.octopus.network/debionetwork/ae48005a0c7ecb4053394559a7f4069e'
+      // Octopus: 'wss://gateway.mainnet.octopus.network/debionetwork/ae48005a0c7ecb4053394559a7f4069e' // https://github.com/polkadot-js/apps/issues/11234
     },
     text: 'DeBio',
     ui: {
@@ -204,7 +249,7 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
   {
     info: 'dock-pos-mainnet',
     providers: {
-      'Dock Association': 'wss://mainnet-node.dock.io'
+      // 'Dock Association': 'wss://mainnet-node.dock.io' // https://github.com/polkadot-js/apps/issues/11460
     },
     text: 'Dock',
     ui: {
@@ -215,8 +260,8 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
   {
     info: 'edgeware',
     providers: {
-      'Commonwealth Labs': 'wss://mainnet2.edgewa.re',
-      JelliedOwl: 'wss://edgeware.jelliedowl.net'
+      // 'Commonwealth Labs': 'wss://mainnet2.edgewa.re', // https://github.com/polkadot-js/apps/issues/10373
+      'JelliedOwl Bangalore': 'wss://edgeware-rpc3.jelliedowl.net'
       // OnFinality: 'wss://edgeware.api.onfinality.io/public-ws' // https://github.com/polkadot-js/apps/issues/9795
     },
     text: 'Edgeware',
@@ -236,6 +281,17 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
       color: '#496ddb',
       logo: assetsEnjSVG,
       logoSquare: squareEfinitySVG
+    }
+  },
+  {
+    info: 'elysium',
+    providers: {
+      Elysium: 'wss://ws.elysiumchain.tech'
+    },
+    text: 'Elysium',
+    ui: {
+      color: '#140533',
+      logo: nodesElysiumPNG
     }
   },
   {
@@ -273,7 +329,7 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
   {
     info: 'innovatorchain',
     providers: {
-      Innovator: 'wss://rpc.innovatorchain.com'
+      // Innovator: 'wss://rpc.innovatorchain.com' // https://github.com/polkadot-js/apps/issues/10373
     },
     text: 'Innovator Chain',
     ui: {
@@ -285,7 +341,8 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
     info: 'joystream',
     providers: {
       Joyutils: 'wss://rpc.joyutils.org',
-      Jsgenesis: 'wss://rpc.joystream.org'
+      Jsgenesis: 'wss://rpc.joystream.org',
+      'l1.media': 'wss://rpc.l1.media'
     },
     text: 'Joystream',
     ui: {
@@ -297,7 +354,7 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
   {
     info: 'jur',
     providers: {
-      'Iceberg Nodes': 'wss://jur-mainnet-archive-rpc-1.icebergnodes.io'
+      // 'Iceberg Nodes': 'wss://jur-mainnet-archive-rpc-1.icebergnodes.io' // https://github.com/polkadot-js/apps/issues/10289
       // 'Simply Staking': 'wss://jur-archive-mainnet-1.simplystaking.xyz/VX68C07AR4K2/ws' // https://github.com/polkadot-js/apps/issues/10172
     },
     text: 'Jur',
@@ -310,7 +367,7 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
   {
     info: 'kulupu',
     providers: {
-      Kulupu: 'wss://rpc.kulupu.corepaper.org/ws'
+      // Kulupu: 'wss://rpc.kulupu.corepaper.org/ws' https://github.com/polkadot-js/apps/issues/11157
     },
     text: 'Kulupu',
     ui: {
@@ -331,13 +388,23 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
     }
   },
   {
+    info: 'Liberland',
+    providers: {
+      Dwellir: 'wss://liberland-rpc.n.dwellir.com',
+      'Liberland Government': 'wss://mainnet.liberland.org'
+    },
+    text: 'Liberland mainnet',
+    ui: {
+      color: 'rgb(13, 52, 93)',
+      logo: chainsLiberlandPNG
+    }
+  },
+  {
     info: 'logion',
     providers: {
-      'Logion 1': 'wss://rpc01.logion.network',
-      'Logion 2': 'wss://rpc02.logion.network',
-      'Logion 3': 'wss://rpc03.logion.network'
+      // 'Logion 1': 'wss://rpc01.logion.network' // https://github.com/polkadot-js/apps/issues/10667
     },
-    text: 'Logion Standalone',
+    text: 'Logion Solochain (Archive)',
     ui: {
       color: 'rgb(21, 38, 101)',
       logo: chainsLogionPNG,
@@ -371,7 +438,7 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
     info: 'myriad',
     providers: {
       // Myriad: 'wss://ws-rpc.myriad.social', // https://github.com/polkadot-js/apps/issues/10172
-      Octopus: 'wss://gateway.mainnet.octopus.network/myriad/a4cb0a6e30ff5233a3567eb4e8cb71e0'
+      // Octopus: 'wss://gateway.mainnet.octopus.network/myriad/a4cb0a6e30ff5233a3567eb4e8cb71e0' // https://github.com/polkadot-js/apps/issues/11263
     },
     text: 'Myriad',
     ui: {
@@ -383,7 +450,7 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
   {
     info: 'neatcoin',
     providers: {
-      Neatcoin: 'wss://rpc.neatcoin.org/ws'
+      // Neatcoin: 'wss://rpc.neatcoin.org/ws' https://github.com/polkadot-js/apps/issues/11157
     },
     text: 'Neatcoin',
     ui: {}
@@ -413,7 +480,9 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
   {
     info: 'polkadex',
     providers: {
+      // OnFinality: 'wss://polkadex.api.onfinality.io/public-ws', // https://github.com/polkadot-js/apps/issues/11827
       PolkadexSup: 'wss://so.polkadex.ee'
+      // RadiumBlock: 'wss://polkadex.public.curie.radiumblock.co/ws', // https://github.com/polkadot-js/apps/issues/12067
     },
     text: 'Polkadex',
     ui: {
@@ -472,8 +541,8 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
     providers: {
       OnFinality: 'wss://sora.api.onfinality.io/public-ws',
       'SORA Parliament Ministry of Finance': 'wss://ws.mof.sora.org',
-      'SORA Parliament Ministry of Finance #2': 'wss://mof2.sora.org',
-      'SORA Parliament Ministry of Finance #3': 'wss://mof3.sora.org'
+      'SORA Parliament Ministry of Finance #2': 'wss://mof2.sora.org'
+      // 'SORA Parliament Ministry of Finance #3': 'wss://mof3.sora.org' // https://github.com/polkadot-js/apps/issues/12007
     },
     text: 'SORA',
     ui: {
@@ -538,6 +607,30 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
     }
   },
   {
+    info: 'tangle',
+    providers: {
+      Dwellir: 'wss://tangle-mainnet-rpc.n.dwellir.com',
+      Webb: 'wss://rpc.tangle.tools'
+    },
+    text: 'Tangle',
+    ui: {
+      color: '#7578fb',
+      logo: chainsTanglePNG
+    }
+  },
+  {
+    info: 'tanssi',
+    isPeople: true,
+    providers: {
+      'Tanssi Foundation': 'wss://services.tanssi-mainnet.network/tanssi'
+    },
+    text: 'Tanssi',
+    ui: {
+      color: '#149b9bff',
+      logo: nodesTanssiSVG
+    }
+  },
+  {
     info: 'ternoa',
     providers: {
       CapsuleCorp: 'wss://mainnet.ternoa.network' // https://github.com/polkadot-js/apps/issues/10172
@@ -547,6 +640,28 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
       color: '#d622ff',
       logo: assetsCapsSVG,
       logoSquare: squareTernoaAlphanetSVG
+    }
+  },
+  {
+    info: 'torus',
+    providers: {
+      mainnet: 'wss://api.torus.network'
+    },
+    text: 'Torus',
+    ui: {
+      color: '#070A0E',
+      logo: chainsTorusPNG
+    }
+  },
+  {
+    info: 'tscs-mainnet',
+    providers: {
+      SuperEX: 'wss://testnetrpc.scschain.com'
+    },
+    text: 'TSCS Network',
+    ui: {
+      color: '#FFAB75',
+      logo: nodesTscsPNG
     }
   },
   {
@@ -573,9 +688,11 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
   },
   {
     info: 'vara',
+    isPeopleForIdentity: false,
     providers: {
-      Blast: 'wss://vara-mainnet.public.blastapi.io',
+      // Blast: 'wss://vara-mainnet.public.blastapi.io', // https://github.com/polkadot-js/apps/issues/11577
       Gear: 'wss://rpc.vara.network'
+      // 'P2P.org': 'wss://vara.substrate-rpc.p2p.org/' // https://github.com/polkadot-js/apps/issues/11337
     },
     text: 'Vara',
     ui: {
@@ -604,6 +721,22 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
     ui: {
       color: 'linear-gradient(-90deg, #9400D3 0%, #5A5CA9 50%, #00BFFF 100%)',
       logo: nodesDatahighwayPNG
+    }
+  },
+  {
+    genesisHash: ZKVERIFY_GENESIS,
+    info: 'zkVerify',
+    isRelay: true,
+    linked: [
+      ...zkVerifyParas
+    ],
+    providers: {
+      zkverify: 'wss://zkverify-rpc.zkverify.io'
+    },
+    text: 'zkVerify',
+    ui: {
+      color: '#B5FFA5',
+      logo: nodesZkVerifyPNG
     }
   }
 ];

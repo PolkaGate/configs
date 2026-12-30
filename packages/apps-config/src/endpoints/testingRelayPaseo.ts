@@ -5,10 +5,10 @@
 import type { EndpointOption } from './types.js';
 
 import { PASEO_GENESIS } from '../api/constants.js';
-import { chainsBulletinPNG, chainsCoretimeKusamaSVG, chainsMyxcavPNG, chainsNeurowebTestnetPNG, chainsPeoplePaseoSVG, chainsPopNetworkSVG, chainsQfNetworkPNG, chainsWatrPNG, chainsWeTEESVG } from '../ui/logos/chains/index.js';
-import { assetsAjunSVG, assetsAmpeSVG, assetsAvtSVG, assetsBajuSVG, assetsBncSVG, assetsFrqcySVG, assetsHeiSVG, assetsHydroSVG, assetsKiltSVG, assetsKrestSVG, assetsLaosSVG, assetsNodlSVG, assetsPasSVG, assetsTeerSVG, assetsZtgSVG } from '../ui/logos/assets/index.js';
-import { nodesBridgeHubSVG, nodesCollectivesSVG, nodesDarwiniaKoiSVG, nodesHyperbridgeSVG, nodesIdealNetworkSVG, nodesIdncSVG, nodesMandalaPNG, nodesMusePNG, nodesMyriadPaseoSVG, nodesOpalLogoPNG, nodesPaseoAssetHubSVG, nodesRegionxPNG, nodesRexSVG, nodesXodePNG } from '../ui/logos/nodes/index.js';
-import { squareAjunaSVG, squareAssetHubTestnetSVG, squareBajunSVG, squareBifrostPolkadotSVG, squareDarwiniaSVG, squareFrequencySVG, squareHyperbridgeSVG, squareIntegriteeSVG, squareKiltPeregrineTestnetSVG, squareLaosSVG, squareNeuroWebSVG, squareNodleSVG, squarePaseoTestnetSVG } from '../ui/logos/square/index.js';
+import { chainsBulletinPNG, chainsBulletinSVG, chainsNeurowebTestnetPNG, chainsPeoplePaseoSVG, chainsQfNetworkPNG, chainsShibuyaSVG, chainsWatrPNG, chainsWeTEESVG } from '../ui/logos/chains/index.js';
+import { assetsAmpeSVG, assetsAvtSVG, assetsBajuSVG, assetsFrqcySVG, assetsHeiSVG, assetsHydroSVG, assetsKiltSVG, assetsNodlSVG, assetsPasSVG, assetsTeerSVG, assetsZtgSVG } from '../ui/logos/assets/index.js';
+import { nodesDarwiniaKoiSVG, nodesFintraSVG, nodesHyperbridgeSVG, nodesMyriadPaseoSVG, nodesOpalLogoPNG, nodesPaseoAssetHubSVG, nodesRegionxPNG } from '../ui/logos/nodes/index.js';
+import { squareAssetHubTestnetSVG, squareBajunSVG, squareDarwiniaSVG, squareFrequencySVG, squareHyperbridgeSVG, squareIntegriteeSVG, squareKiltPeregrineTestnetSVG, squareNeuroWebSVG, squareNodleSVG, squarePaseoTestnetSVG } from '../ui/logos/square/index.js';
 // import { testnetParachainSVG } from '../ui/logos/nodes/index.js';
 import { getTeleports } from './util.js';
 
@@ -20,33 +20,6 @@ import { getTeleports } from './util.js';
 //
 // IMPORTANT: Alphabetical based on text
 export const testParasPaseo: Omit<EndpointOption, 'teleport'>[] = [
-  // {
-  //   homepage: 'https://testPaseoParachainExample.com',
-  //   info: 'paseoparachain',
-  //   paraId: 2345,
-  //   providers: {
-  //     Acurast: 'wss://paseo-parachain-testnet-ws.prod.gke.papers.tech'
-  //   },
-  //   text: 'Testnet Parachain',
-  //   ui: {
-  //     color: '#000000',
-  //     logo: testnetParachainSVG
-  //   }
-  // }
-  {
-    homepage: 'https://ajuna.io/',
-    info: 'Ajuna(paseo)',
-    paraId: 2051,
-    providers: {
-      BajunNetwork: 'wss://rpc-paseo.ajuna.network'
-    },
-    text: 'Ajuna Network (Paseo)',
-    ui: {
-      color: '#161212',
-      logo: assetsAjunSVG,
-      logoSquare: squareAjunaSVG
-    }
-  },
   {
     info: 'paseoAmplitude',
     paraId: 2124,
@@ -87,21 +60,6 @@ export const testParasPaseo: Omit<EndpointOption, 'teleport'>[] = [
     }
   },
   {
-    homepage: 'https://bifrost.io',
-    info: 'Bifrost(Paseo)',
-    paraId: 2030,
-    providers: {
-      Liebi: 'wss://bifrost-rpc.paseo.liebi.com/ws',
-      Liebi2: 'wss://bifrost-rpc.paseo2.liebi.com/ws'
-    },
-    text: 'Bifrost',
-    ui: {
-      color: '#5a25f0',
-      logo: assetsBncSVG,
-      logoSquare: squareBifrostPolkadotSVG
-    }
-  },
-  {
     info: 'bulletin',
     paraId: 5118,
     providers: {
@@ -127,21 +85,21 @@ export const testParasPaseo: Omit<EndpointOption, 'teleport'>[] = [
       logoSquare: squareDarwiniaSVG
     }
   },
-  // {
-  //   homepage: 'https://fintradex.io/',
-  //   info: 'Fintra',
-  //   isPeopleForIdentity: true,
-  //   paraId: 4910,
-  //   providers: {
-  //     // FINTRA: 'wss://testnet.fintra.network' // https://github.com/polkadot-js/apps/issues/12068
-  //   },
-  //   relayName: 'paseo',
-  //   text: 'Fintra',
-  //   ui: {
-  //     color: '#2596be',
-  //     logo: nodesFintraSVG
-  //   }
-  // },
+  {
+    homepage: 'https://fintradex.io/',
+    info: 'Fintra',
+    isPeopleForIdentity: true,
+    paraId: 4910,
+    providers: {
+      // FINTRA: 'wss://testnet.fintra.network' // https://github.com/polkadot-js/apps/issues/12068
+    },
+    relayName: 'paseo',
+    text: 'Fintra',
+    ui: {
+      color: '#2596be',
+      logo: nodesFintraSVG
+    }
+  },
   {
     homepage: 'https://www.frequency.xyz',
     info: 'Frequency',
@@ -187,39 +145,14 @@ export const testParasPaseo: Omit<EndpointOption, 'teleport'>[] = [
     info: 'Hyperbridge',
     paraId: 4009,
     providers: {
-      BlockOps: 'wss://hyperbridge-paseo-rpc.blockops.network'
+      BlockOps: 'wss://hyperbridge-paseo-rpc.blockops.network',
+      'Polytope Labs': 'wss://gargantua.rpc.polytope.technology'
     },
     text: 'Hyperbridge (Gargantua)',
     ui: {
       color: '#ED6FF1',
       logo: nodesHyperbridgeSVG,
       logoSquare: squareHyperbridgeSVG
-    }
-  },
-  {
-    homepage: 'https://idealabs.network/',
-    info: 'Ideal Network',
-    paraId: 4502,
-    providers: {
-      'IDN Node': 'wss://idn0-testnet.idealabs.network'
-    },
-    text: 'Ideal Network',
-    ui: {
-      color: 'rgb(17, 35, 77)',
-      logo: nodesIdealNetworkSVG
-    }
-  },
-  {
-    homepage: 'https://idealabs.network/',
-    info: 'IDN Consumer',
-    paraId: 4594,
-    providers: {
-      'IDN Node': 'wss://idnc0-testnet.idealabs.network'
-    },
-    text: 'IDN Consumer',
-    ui: {
-      color: 'rgb(241,208,84)',
-      logo: nodesIdncSVG
     }
   },
   {
@@ -247,62 +180,6 @@ export const testParasPaseo: Omit<EndpointOption, 'teleport'>[] = [
       color: 'linear-gradient(45deg, #f05a27 0%, #8c145a 100%)',
       logo: assetsKiltSVG,
       logoSquare: squareKiltPeregrineTestnetSVG
-    }
-  },
-  {
-    homepage: 'https://virto.network/',
-    info: 'kreivo',
-    isPeopleForIdentity: true,
-    paraId: 2281,
-    providers: {
-      Kippu: 'wss://testnet.kreivo.kippu.rocks/'
-    },
-    relayName: 'paseo',
-    text: 'Kreivo de Paseo - By Virto',
-    ui: {
-      color: '#294940',
-      identityIcon: 'polkadot',
-      logo: assetsKrestSVG
-    }
-  },
-  {
-    homepage: 'https://laosnetwork.io/',
-    info: 'laos-sigma',
-    paraId: 4006,
-    providers: {
-      'freeverse.io': 'wss://rpc.laossigma.laosfoundation.io'
-    },
-    text: 'Laos Sigma',
-    ui: {
-      color: '#363435',
-      logo: assetsLaosSVG,
-      logoSquare: squareLaosSVG,
-    }
-  },
-  {
-    homepage: 'https://mandalachain.io',
-    info: 'Mandala',
-    paraId: 4818,
-    providers: {
-      Autobot: 'wss://rpc1.paseo.mandalachain.io',
-      Bumblebee: 'wss://rpc2.paseo.mandalachain.io'
-    },
-    text: 'Mandala',
-    ui: {
-      color: '#0036ac',
-      logo: nodesMandalaPNG
-    }
-  },
-  {
-    info: 'muse',
-    paraId: 3369,
-    providers: {
-      Parity: 'wss://paseo-muse-rpc.polkadot.io'
-    },
-    text: 'Muse network',
-    ui: {
-      color: '#110ff9',
-      logo: nodesMusePNG
     }
   },
   {
@@ -359,32 +236,6 @@ export const testParasPaseo: Omit<EndpointOption, 'teleport'>[] = [
     }
   },
   {
-    info: 'paseoEwx',
-    paraId: 3345,
-    providers: {
-      'Energy Web': 'wss://public-rpc.testnet.energywebx.com/'
-    },
-    text: 'PEX',
-    ui: {
-      color: '#452E66',
-      logo: nodesRexSVG
-    }
-  },
-  {
-    homepage: 'https://popnetwork.xyz/',
-    info: 'Pop Network',
-    paraId: 4001,
-    providers: {
-      'R0GUE-RPC1': 'wss://rpc1.paseo.popnetwork.xyz'
-      // 'R0GUE-RPC2': 'wss://rpc2.paseo.popnetwork.xyz', // https://github.com/polkadot-js/apps/issues/11629
-    },
-    text: 'Pop Network',
-    ui: {
-      color: 'linear-gradient(to right, rgb(230, 0, 122), rgb(83, 15, 160))',
-      logo: chainsPopNetworkSVG
-    }
-  },
-  {
     homepage: 'https://qfnetwork.xyz/',
     info: 'qf-paseo',
     paraId: 4775,
@@ -409,20 +260,20 @@ export const testParasPaseo: Omit<EndpointOption, 'teleport'>[] = [
       logo: nodesRegionxPNG
     }
   },
-  // {
-  //   homepage: 'https://astar.network',
-  //   info: 'PaseoShibuyaChain',
-  //   paraId: 2000,
-  //   providers: {
-  //     // Astar: 'wss://rpc.shibuya.astar.network' // https://github.com/polkadot-js/apps/issues/11950
-  //   },
-  //   relayName: 'paseo',
-  //   text: 'Shibuya Testnet (Astar)',
-  //   ui: {
-  //     color: '#e84366',
-  //     logo: chainsShibuyaSVG
-  //   }
-  // },
+  {
+    homepage: 'https://astar.network',
+    info: 'PaseoShibuyaChain',
+    paraId: 2000,
+    providers: {
+      Astar: 'wss://rpc.shibuya.astar.network'
+    },
+    relayName: 'paseo',
+    text: 'Shibuya Testnet (Astar)',
+    ui: {
+      color: '#e84366',
+      logo: chainsShibuyaSVG
+    }
+  },
   {
     info: 'paseoWatr',
     paraId: 2058,
@@ -449,32 +300,6 @@ export const testParasPaseo: Omit<EndpointOption, 'teleport'>[] = [
     }
   },
   {
-    homepage: 'https://xcavate.io/',
-    info: 'Xcavate',
-    paraId: 4683,
-    providers: {
-      Xcavate_OnFinality: 'wss://xcavate-paseo.api.onfinality.io/public-ws'
-    },
-    text: 'Xcavate',
-    ui: {
-      color: '#FF0083',
-      logo: chainsMyxcavPNG
-    }
-  },
-  {
-    homepage: 'https://xode.net',
-    info: 'paseoXode',
-    paraId: 4607,
-    providers: {
-      // XodeCommunity: 'wss://paseo-rpcnode.xode.net' // https://github.com/polkadot-js/apps/issues/12007
-    },
-    text: 'Xode',
-    ui: {
-      color: '#ed1f7a',
-      logo: nodesXodePNG
-    }
-  },
-  {
     homepage: 'zeitgeist.pm',
     info: 'ZeitgeistBatteryStation',
     paraId: 2101,
@@ -496,8 +321,6 @@ export const testParasPaseoCommon: EndpointOption[] = [
     paraId: 1000,
     providers: {
       Dwellir: 'wss://asset-hub-paseo-rpc.n.dwellir.com',
-      IBP1: 'wss://asset-hub-paseo.ibp.network',
-      IBP2: 'wss://asset-hub-paseo.dotters.network',
       // StakeWorld: 'wss://rpc-assethub-paseo.stakeworld.io',
       TurboFlakes: 'wss://sys.turboflakes.io/asset-hub-paseo'
     },
@@ -511,63 +334,31 @@ export const testParasPaseoCommon: EndpointOption[] = [
     }
   },
   {
-    info: 'PaseoBridgeHub',
+    info: 'PaseoBulletin',
     isPeopleForIdentity: true,
-    paraId: 1002,
+    paraId: 1010,
     providers: {
-      IBP1: 'wss://bridge-hub-paseo.ibp.network',
-      IBP2: 'wss://bridge-hub-paseo.dotters.network'
+      SIK: 'wss://bullet.sik.rocks',
+      StakingLand: 'wss://bulletin-paseo.tservices.es:8443',
+      TunaStaking: 'wss://bullet.tunastaking.eu'
     },
     relayName: 'paseo',
     teleport: [-1, 1000],
-    text: 'Bridge Hub',
+    text: 'Bulletin',
     ui: {
-      color: '#AAADD7',
-      logo: nodesBridgeHubSVG
+      color: '#6B2D84',
+      logo: chainsBulletinSVG
     }
   },
   {
-    info: 'PaseoCollectives',
-    isPeopleForIdentity: true,
-    paraId: 1001,
-    providers: {
-      IBP1: 'wss://collectives-paseo.ibp.network',
-      IBP2: 'wss://collectives-paseo.dotters.network'
-    },
-    relayName: 'paseo',
-    teleport: [-1, 1000],
-    text: 'Collectives',
-    ui: {
-      color: '#e6777a',
-      logo: nodesCollectivesSVG
-    }
-  },
-  {
-    info: 'PaseoCoretime',
-    isPeopleForIdentity: true,
-    paraId: 1005,
-    providers: {
-      IBP1: 'wss://coretime-paseo.ibp.network',
-      IBP2: 'wss://coretime-paseo.dotters.network'
-      // ParaNodes: 'wss://paseo-coretime.paranodes.io', // https://github.com/polkadot-js/apps/issues/11587
-    },
-    relayName: 'paseo',
-    teleport: [-1],
-    text: 'Coretime',
-    ui: {
-      color: '#113911',
-      logo: chainsCoretimeKusamaSVG
-    }
-  },
-  {
-    info: 'PaseoPeople',
+    info: 'PaseoPeopleChain',
     isPeople: true,
     isPeopleForIdentity: false,
     paraId: 1004,
     providers: {
-      Amforc: 'wss://people-paseo.rpc.amforc.com',
-      IBP1: 'wss://people-paseo.ibp.network',
-      IBP2: 'wss://people-paseo.dotters.network'
+      'Gatotech Unlimited': 'wss://people-paseo.gatotech.network',
+      Rotko: 'wss://people-paseo.rotko.net',
+      interweb: 'wss://rpc.interweb-it.com/people-paseo'
     },
     relayName: 'paseo',
     teleport: [-1],
@@ -590,12 +381,10 @@ export const testRelayPaseo: EndpointOption = {
     ...testParasPaseo
   ],
   providers: {
-    Amforc: 'wss://paseo.rpc.amforc.com',
     Dwellir: 'wss://paseo-rpc.n.dwellir.com',
-    IBP1: 'wss://paseo.ibp.network',
-    IBP2: 'wss://paseo.dotters.network'
-    // StakeWorld: 'wss://rpc-paseo.stakeworld.io'
-    // Zondax: 'wss://api2.zondax.ch/pas/node/rpc' // https://github.com/polkadot-js/apps/issues/11199
+    StakeWorld: 'wss://rpc-paseo.stakeworld.io',
+    TurboFlakes: 'wss://paseo-v2.rpc.turboflakes.io',
+    interweb: 'wss://rpc.interweb-it.com/paseo'
     // 'light client': 'light://substrate-connect/paseo'
   },
   teleport: getTeleports(testParasPaseoCommon),
