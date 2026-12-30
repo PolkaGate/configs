@@ -33,7 +33,7 @@
     "build:images": "node scripts/imgConvert.mjs",
     "build:publish": "cd packages/apps-config/build && npm publish --auth-type=web --access public --loglevel verbose --foreground-scripts",
     "build:typesBundle": "polkadot-dev-run-test --env node --loader extensionless typesBundle",
-    "ci:chainEndpoints": "polkadot-dev-run-test --env node packages/apps-config/src/ci/chainEndpoints",
+    "ci:chainEndpoints": "node --no-warnings --enable-source-maps --require @polkadot/dev-test/node --loader @polkadot/dev-ts/cached --test --test-reporter=./scripts/chain-endpoint-reporter.mjs packages/apps-config/src/ci/chainEndpoints.spec.ts",
     "ci:chainTypes": "echo ok",
     "clean": "polkadot-dev-clean-build",
     "docs": "echo \"skipping docs\"",
