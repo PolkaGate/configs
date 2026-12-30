@@ -24,7 +24,8 @@ jobs:
         CI_LOG: 123
       run: |
         yarn install --immutable | grep -v 'YN0013'
-        yarn ci:chainEndpoints
+        set -o pipefail
+        yarn ci:chainEndpoints 2>&1 | tee -a .github/chain-endpoints.md
 
     - name: issue
       if: ${{ failure() }}
