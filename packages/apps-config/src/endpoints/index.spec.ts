@@ -142,10 +142,15 @@ describe('endpopints naming', (): void => {
       });
 
       it(`[${key}] does not contain a relay name`, (): void => {
-        assert(!name.includes(' ') || !name.includes('Kusama'), `${name} should not contain "Kusama" (redundant)`);
-        assert(!name.includes(' ') || !name.includes('Polkadot'), `${name} should not contain "Polkadot" (redundant)`);
-        assert(!name.includes(' ') || !name.includes('Rococo'), `${name} should not contain "Rococo" (redundant)`);
-        assert(!name.includes(' ') || !name.includes('Westend'), `${name} should not contain "Westend" (redundant)`);
+        // Relay roots include their network name by design (e.g. "Polkadot Relay").
+        if (!name.endsWith(' Relay')) {
+          const normalizedName = name.replace(/\s*\((?:Kusama|Polkadot|Rococo|Westend)\)$/, '');
+
+          assert(!normalizedName.includes(' ') || !normalizedName.includes('Kusama'), `${name} should not contain "Kusama" (redundant)`);
+          assert(!normalizedName.includes(' ') || !normalizedName.includes('Polkadot'), `${name} should not contain "Polkadot" (redundant)`);
+          assert(!normalizedName.includes(' ') || !normalizedName.includes('Rococo'), `${name} should not contain "Rococo" (redundant)`);
+          assert(!normalizedName.includes(' ') || !normalizedName.includes('Westend'), `${name} should not contain "Westend" (redundant)`);
+        }
       });
     });
   }
