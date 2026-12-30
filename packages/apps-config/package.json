@@ -9,7 +9,7 @@
   "repository": {
     "directory": "packages/apps-config",
     "type": "git",
-    "url": "https://github.com/polkagate/configs.git"
+    "url": "https://github.com/PolkaGate/configs"
   },
   "sideEffects": false,
   "type": "module",

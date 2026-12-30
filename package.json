@@ -12,7 +12,7 @@
   "private": true,
   "repository": {
     "type": "git",
-    "url": "https://github.com/polkagate/configs.git"
+    "url": "https://github.com/PolkaGate/configs"
   },
   "sideEffects": false,
   "type": "module",
